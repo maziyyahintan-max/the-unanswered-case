@@ -1,0 +1,83 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Courier+Prime:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111210;
+    color: #e5dfd2;
+    font-family: 'Courier Prime', monospace;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    text-align: center;
+    padding: 60px 25px;
+    border: 1px solid #554b3b;
+    background: #191a17;
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+}
+
+.case-number {
+    color: #b49a70;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 7vw, 65px);
+    font-weight: 400;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: #aaa18f;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.divider {
+    width: 90px;
+    height: 1px;
+    background: #b49a70;
+    margin: 35px auto;
+}
+
+.status {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #9b675c;
+    margin-bottom: 35px;
+}
+
+button {
+    background: transparent;
+    color: #d5c6a9;
+    border: 1px solid #b49a70;
+    padding: 15px 35px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 12px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: #b49a70;
+    color: #111210;
+    box-shadow: 0 0 20px rgba(180,154,112,0.25);
+}
